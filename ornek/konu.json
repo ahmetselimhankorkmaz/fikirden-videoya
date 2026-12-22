@@ -1,0 +1,42 @@
+{
+  "durum": "onaylandi",
+  "baslik": "Toplantı kaydını 3 komutla karar tablosuna ve takip mailine çevir",
+  "ozet": "Toplantıdan sonra notları elle temize çekmek yerine transkripti yapay zekaya verip kararları, sorumluları ve tarihleri tablo halinde çıkarabilirsin. Emin olunmayan yerler işaretleniyor, ardından katılımcılara gidecek takip maili yazılıyor. İzleyici aynı gün kendi toplantısında uygulayabileceği üç komut öğreniyor.",
+  "tur": "Is-Akisi",
+  "kanca": "Toplantı notunu elle temize çekiyorsan, şu üç komutu kaydet.",
+  "araclar": [
+    "ChatGPT"
+  ],
+  "adimlar": [
+    "Toplantıyı kaydet ve transkriptini al. Mac'te ChatGPT Record'u kullanabilirsin; diğer herkes telefonda kaydedip transkript alabilir.",
+    "Transkripti yapıştır ve şunu yaz: 'Yalnız transkriptte geçen bilgileri kullan: 1) alınan kararlar, 2) kim neyi hangi tarihe kadar yapacak (tablo halinde), 3) açık kalan sorular. Emin olmadığın yerleri [?] ile işaretle.'",
+    "[?] işaretli satırları kendin kontrol edip düzelt.",
+    "Sonra şunu yaz: 'Bu tablodan katılımcılara gidecek 5 cümlelik bir takip maili yaz.'"
+  ],
+  "erisim": "Transkriptle yapılan yöntem herkes için geçerli. ChatGPT Record yalnız ChatGPT Classic for macOS'ta; Plus, Pro, Business, Enterprise ve Edu planlarında var ve oturum başına en fazla 2 saat kaydediyor. Resmî sayfaya göre en iyi İngilizcede çalışıyor; Türkçe performansı doğrulanamadı.",
+  "ilham": {
+    "tip": "haber",
+    "aciklama": "OpenAI'nin ChatGPT Record yardım sayfası ve 'günlük iş akışı' taraması (gündem araştırması C1).",
+    "url": "https://help.openai.com/en/articles/11487532-chatgpt-record"
+  },
+  "nedenSimdi": "Yıl sonu planlama toplantılarının yoğun olduğu dönem. Bu her zaman geçerli bir iş ve çalışanların en sık zaman kaybettiği işlerden biri.",
+  "farkimiz": "Record'u merkeze almıyoruz, çünkü Mac'e bağlı, ücretli ve Türkçede zayıf olabilir. Herkesin telefonla yapabileceği transkript yolunu anlatıyoruz. 'Yalnız transkriptteki bilgiyi kullan' ve [?] işaretiyle uydurma riskini azaltıyoruz.",
+  "kaynaklar": [
+    {
+      "url": "https://help.openai.com/en/articles/11487532-chatgpt-record",
+      "baslik": "ChatGPT Record",
+      "neyiDogruluyor": "Record'un planlarını, 2 saat sınırını, macOS şartını ve en iyi İngilizcede çalıştığını"
+    }
+  ],
+  "puan": {
+    "ilk3sn": 4,
+    "fayda": 5,
+    "ozgunluk": 3,
+    "gorsel": 4,
+    "dogrulanabilirlik": 4
+  },
+  "gundem": 3,
+  "tekrar": "kismen",
+  "benzedigiIslenenKonu": "'Yapay zekanın detay uydurması'. Fark: Bu video uydurma riskini anlatmıyor, toplantıdan maile uzanan bir iş akışını öğretiyor. Uydurmaya karşı önlem yalnız bir adım olarak geçiyor.",
+  "toplam": 23
+}

@@ -1,0 +1,262 @@
+{
+  "baslik": "Toplantı kaydını 3 komutla karar tablosuna ve takip mailine çevir",
+  "kancaTuru": "soru",
+  "ctaTuru": "takip",
+  "sahneler": [
+    {
+      "tts": "[curious] Toplantıdan sonra notları hâlâ ELLE mi temize çekiyorsun? [confident] Şu ÜÇ komutu kaydet. [short pause] [softly] İkincisi, şüpheli yerleri gösteriyor.",
+      "planlar": [
+        {
+          "kelime": "Toplantıdan",
+          "gorsel": "kelime",
+          "metin": "TOPLANTI BİTTİ...",
+          "alt": "notlar hâlâ dağınık",
+          "logolar": [],
+          "maddeler": [],
+          "sohbet": null,
+          "karsilastirma": null,
+          "alinti": null,
+          "poz": null,
+          "vurgu": "amber"
+        },
+        {
+          "kelime": "ELLE",
+          "gorsel": "karakter",
+          "metin": "Hepsini elle mi yazıyorsun?",
+          "alt": null,
+          "logolar": [],
+          "maddeler": [],
+          "sohbet": null,
+          "karsilastirma": null,
+          "alinti": null,
+          "poz": "worried",
+          "vurgu": "amber"
+        },
+        {
+          "kelime": "Şu",
+          "gorsel": "logo",
+          "metin": "3 komut yeter",
+          "alt": null,
+          "logolar": [
+            "chatgpt"
+          ],
+          "maddeler": [],
+          "sohbet": null,
+          "karsilastirma": null,
+          "alinti": null,
+          "poz": null,
+          "vurgu": "cyan"
+        },
+        {
+          "kelime": "İkincisi",
+          "gorsel": "sayi",
+          "metin": "2. KOMUT",
+          "alt": "şüpheli yerleri gösterir",
+          "logolar": [],
+          "maddeler": [],
+          "sohbet": null,
+          "karsilastirma": null,
+          "alinti": null,
+          "poz": null,
+          "vurgu": "red"
+        }
+      ]
+    },
+    {
+      "tts": "[calm] Önce TELEFONLA kaydet, transkriptini, yani yazılı halini al. [thoughtful] Mac'te ChatGPT'nin Record özelliği var; en iyi İNGİLİZCEDE çalışıyor.",
+      "planlar": [
+        {
+          "kelime": "Önce",
+          "gorsel": "liste",
+          "metin": "1. ADIM: KAYIT",
+          "alt": null,
+          "logolar": [],
+          "maddeler": [
+            {
+              "metin": "Telefonla kaydet",
+              "kelime": "TELEFONLA"
+            },
+            {
+              "metin": "Transkript = yazılı hali",
+              "kelime": "transkriptini"
+            }
+          ],
+          "sohbet": null,
+          "karsilastirma": null,
+          "alinti": null,
+          "poz": null,
+          "vurgu": "amber"
+        },
+        {
+          "kelime": "Mac'te",
+          "gorsel": "kaynak",
+          "metin": "Mac'te: ChatGPT Record",
+          "alt": "Türkçede telefon yolu da yeter",
+          "logolar": [
+            "chatgpt"
+          ],
+          "maddeler": [],
+          "sohbet": null,
+          "karsilastirma": null,
+          "alinti": {
+            "metin": "Record macOS uygulamasında; kayıt en çok 2 saat, en iyi İngilizcede.",
+            "kaynakAdi": "OpenAI Yardım Merkezi – ChatGPT Record"
+          },
+          "poz": null,
+          "vurgu": "cyan"
+        }
+      ]
+    },
+    {
+      "tts": "[confident] Sonra transkripti yapıştırıp yaz: YALNIZ transkriptteki bilgiyle kararları, görevleri TABLOYA dök. [softly] Emin olmadığın yere SORU İŞARETİ koy.",
+      "planlar": [
+        {
+          "kelime": "Sonra",
+          "gorsel": "logo",
+          "metin": "Transkripti yapıştır",
+          "alt": null,
+          "logolar": [
+            "chatgpt"
+          ],
+          "maddeler": [],
+          "sohbet": null,
+          "karsilastirma": null,
+          "alinti": null,
+          "poz": null,
+          "vurgu": "cyan"
+        },
+        {
+          "kelime": "YALNIZ",
+          "gorsel": "karsilastirma",
+          "metin": null,
+          "alt": "sıradan → usta",
+          "logolar": [],
+          "maddeler": [],
+          "sohbet": null,
+          "karsilastirma": {
+            "yanlis": "Bu toplantıyı özetle.",
+            "dogru": "Yalnız transkriptten: kararlar, kim-ne-tarih, açık sorular"
+          },
+          "alinti": null,
+          "poz": null,
+          "vurgu": "green"
+        },
+        {
+          "kelime": "Emin",
+          "gorsel": "belge",
+          "metin": "KARAR TABLOSU",
+          "alt": "[?] EMİN DEĞİL",
+          "logolar": [],
+          "maddeler": [],
+          "sohbet": null,
+          "karsilastirma": null,
+          "alinti": null,
+          "poz": null,
+          "vurgu": "red"
+        }
+      ]
+    },
+    {
+      "tts": "[serious] Ardından işaretli satırları KENDİN kontrol et. [confident] En son: bu tablodan TAKİP MAİLİ yaz.",
+      "planlar": [
+        {
+          "kelime": "Ardından",
+          "gorsel": "uyari",
+          "metin": "SEN KONTROL ET",
+          "alt": "[?] satırları düzelt",
+          "logolar": [],
+          "maddeler": [],
+          "sohbet": null,
+          "karsilastirma": null,
+          "alinti": null,
+          "poz": null,
+          "vurgu": "red"
+        },
+        {
+          "kelime": "En",
+          "gorsel": "sohbet",
+          "metin": null,
+          "alt": null,
+          "logolar": [
+            "chatgpt"
+          ],
+          "maddeler": [],
+          "sohbet": {
+            "kullanici": "Bu tablodan katılımcılara 5 cümlelik bir takip maili yaz.",
+            "yz": "Merhaba ekip, bugünkü toplantının kararları ve tarihleri şöyle:"
+          },
+          "karsilastirma": null,
+          "alinti": null,
+          "poz": null,
+          "vurgu": "green"
+        }
+      ]
+    },
+    {
+      "tts": "[calm] Sonraki toplantında bulmak için KAYDET, [excited] benzer ipuçları için TAKİP ET.",
+      "planlar": [
+        {
+          "kelime": "Sonraki",
+          "gorsel": "karakter",
+          "metin": "Sonraki toplantıda lazım",
+          "alt": null,
+          "logolar": [],
+          "maddeler": [],
+          "sohbet": null,
+          "karsilastirma": null,
+          "alinti": null,
+          "poz": "point",
+          "vurgu": "amber"
+        },
+        {
+          "kelime": "KAYDET",
+          "gorsel": "cta",
+          "metin": "KAYDET + TAKİP ET",
+          "alt": "3 komut, tek toplantı",
+          "logolar": [],
+          "maddeler": [],
+          "sohbet": null,
+          "karsilastirma": null,
+          "alinti": null,
+          "poz": null,
+          "vurgu": "green"
+        }
+      ]
+    }
+  ],
+  "senaryoMd": "# Toplantı kaydını 3 komutla karar tablosuna ve takip mailine çevir\n\n**Süre hedefi:** 35-40 sn · **Sesli kelime:** 73 · **Plan:** 13 · **Kanca:** soru · **CTA:** kaydet + takip\n\nGörsel dil: kağıt dokulu koyu zemin (GrainOverlay), el yazısı başlıklar (Caveat; Türkçe karakter sorunu çıkarsa Patrick Hand), kesik kenarlı kağıtlar, stamp/snap geçişler. Glow ve cam efekti yok. Sohbet ve arayüz planları (P11) sade panelde çizilir (#131318, ince #26262e kenarlık). Elle çizilmiş ok ve daireler yalnız panelin çevresinde kalır.\n\n---\n\n## Sahne 1: Kanca\n**Seslendirme:** [curious] Toplantıdan sonra notları hâlâ ELLE mi temize çekiyorsun? [confident] Şu ÜÇ komutu kaydet. [short pause] [softly] İkincisi, şüpheli yerleri gösteriyor.\n\n| # | Başlangıç kelimesi | Görsel | Ekran |\n|---|---|---|---|\n| P1 | Toplantıdan | kelime (amber) | Dev el yazısıyla \"TOPLANTI BİTTİ...\", altında \"notlar hâlâ dağınık\". Arkada karalanmış not kağıtları. |\n| P2 | ELLE | karakter, poz *worried* | Balonda \"Hepsini elle mi yazıyorsun?\" |\n| P3 | Şu | logo (ChatGPT) | Logo stamp gibi oturur, altında el yazısıyla \"3 komut yeter\". |\n| P4 | İkincisi | sayı (kırmızı) | Dev \"2. KOMUT\", altında \"şüpheli yerleri gösterir\". Açık döngü burada kurulur, karşılığı P9'da verilir. |\n\n## Sahne 2: Adım 1, kayıt ve transkript\n**Seslendirme:** [calm] Önce TELEFONLA kaydet, transkriptini, yani yazılı halini al. [thoughtful] Mac'te ChatGPT'nin Record özelliği var; en iyi İNGİLİZCEDE çalışıyor.\n\n| # | Başlangıç kelimesi | Görsel | Ekran |\n|---|---|---|---|\n| P5 | Önce | liste: \"1. ADIM: KAYIT\" | \"Telefonla kaydet\" maddesi *TELEFONLA* kelimesinde, \"Transkript = yazılı hali\" maddesi *transkriptini* kelimesinde girer. |\n| P6 | Mac'te | kaynak (ChatGPT logosu küçük) | Alıntı: \"Record macOS uygulamasında; kayıt en çok 2 saat, en iyi İngilizcede.\" Kaynak: OpenAI Yardım Merkezi. Alt satır: \"Türkçede telefon yolu da yeter\". |\n\n## Sahne 3: Adım 2, birinci ve ikinci komut\n**Seslendirme:** [confident] Sonra transkripti yapıştırıp yaz: YALNIZ transkriptteki bilgiyle kararları, görevleri TABLOYA dök. [softly] Emin olmadığın yere SORU İŞARETİ koy.\n\n| # | Başlangıç kelimesi | Görsel | Ekran |\n|---|---|---|---|\n| P7 | Sonra | logo (ChatGPT) | Altında \"Transkripti yapıştır\". |\n| P8 | YALNIZ | karşılaştırma (sıradan → usta) | Yanlış kağıt: \"Bu toplantıyı özetle.\" (üstü elle çizilir). Doğru kağıt: \"Yalnız transkriptten: kararlar, kim-ne-tarih, açık sorular\". |\n| P9 | Emin | belge: \"KARAR TABLOSU\" | Sütunlar: Karar / Kim / Ne / Tarih. Fosforlu kalem satırların üstünden geçer. Bir satıra kırmızı \"[?] EMİN DEĞİL\" damgası vurulur. |\n\n**Ekranda ve açıklamada verilecek tam komut:**\n> Yalnız transkriptte geçen bilgileri kullan: 1) alınan kararlar, 2) kim neyi hangi tarihe kadar yapacak (tablo halinde), 3) açık kalan sorular. Emin olmadığın yerleri [?] ile işaretle.\n\n## Sahne 4: Adım 3 ve 4, kontrol ve takip maili\n**Seslendirme:** [serious] Ardından işaretli satırları KENDİN kontrol et. [confident] En son: bu tablodan TAKİP MAİLİ yaz.\n\n| # | Başlangıç kelimesi | Görsel | Ekran |\n|---|---|---|---|\n| P10 | Ardından | uyarı (kırmızı damga + sarsıntı) | \"SEN KONTROL ET\", altında \"[?] satırları düzelt\". |\n| P11 | En | sohbet (sade arayüz, cevap veren ChatGPT) | Kullanıcı: \"Bu tablodan katılımcılara 5 cümlelik bir takip maili yaz.\" Yapay zeka: \"Merhaba ekip, bugünkü toplantının kararları ve tarihleri şöyle:\". Gönder butonunu elle çizilmiş ok gösterir. |\n\n## Sahne 5: Kapanış\n**Seslendirme:** [calm] Sonraki toplantında bulmak için KAYDET, [excited] benzer ipuçları için TAKİP ET.\n\n| # | Başlangıç kelimesi | Görsel | Ekran |\n|---|---|---|---|\n| P12 | Sonraki | karakter, poz *point* | Balonda \"Sonraki toplantıda lazım\". |\n| P13 | KAYDET | cta | \"KAYDET + TAKİP ET\", altında \"3 komut, tek toplantı\". |\n\n---\n\n### Doğrulama notları\n- Record bilgileri (macOS şartı, 2 saatlik sınır, en iyi İngilizcede çalışması) yalnız OpenAI yardım sayfasına dayanır. Hangi ücretli planlarda olduğu videoda geçmez, böylece eskiyebilecek bir ayrıntı vermemiş oluruz.\n- [?] işaretinin uydurmayı tamamen önlediği söylenmez. Seste \"şüpheli yerleri gösteriyor\" denir; son kontrol izleyicidedir (P10).\n- Seste yalnız konu aracı ChatGPT geçer. Birinci tekil şahıs deneyim anlatımı yok.\n\n### Kaynaklar\n1. OpenAI Yardım Merkezi: ChatGPT Record. https://help.openai.com/en/articles/11487532-chatgpt-record",
+  "instagramAciklama": "Toplantı notunu elle temize çekmeyi bırak, şu 3 komutu kullan 👇\n1) Telefonla kaydet, transkripti yapıştır: \"Yalnız transkriptte geçen bilgileri kullan: 1) alınan kararlar, 2) kim neyi hangi tarihe kadar yapacak (tablo halinde), 3) açık kalan sorular. Emin olmadığın yerleri [?] ile işaretle.\"\n2) [?] işaretli satırları kendin kontrol edip düzelt.\n3) \"Bu tablodan katılımcılara gidecek 5 cümlelik bir takip maili yaz.\"\nKaynak: OpenAI Yardım Merkezi, ChatGPT Record sayfası (Mac'te çalışır, kayıt sınırı 2 saat, en iyi İngilizcede çalışır).",
+  "hashtagler": [
+    "#yapayzeka",
+    "#chatgpt",
+    "#verimlilik",
+    "#toplantı",
+    "#yapayzekaipuçları",
+    "#işhayatı",
+    "#prompt"
+  ],
+  "kapak": {
+    "baslik": "Toplantı notunu\n*3 komutla* bitir",
+    "vurgu": "green",
+    "gorsel": {
+      "tur": "karsilastirma",
+      "ana": "",
+      "alt": null,
+      "damga": null,
+      "sohbet": null,
+      "karsilastirma": {
+        "yanlis": "Notları elle temize çek",
+        "dogru": "Transkript → tablo → mail"
+      }
+    }
+  },
+  "kaynaklar": [
+    {
+      "url": "https://help.openai.com/en/articles/11487532-chatgpt-record",
+      "baslik": "OpenAI Yardım Merkezi: ChatGPT Record"
+    }
+  ],
+  "konu": "Toplantı kaydını 3 komutla karar tablosuna ve takip mailine çevir",
+  "tur": "Is-Akisi",
+  "toplamKelime": 73
+}
