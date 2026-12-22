@@ -1,0 +1,11 @@
+{
+  "hesaplar": [
+    {
+      "ad": "Örnek Kanal",
+      "platform": "youtube",
+      "id": "YOUTUBE_KANAL_KIMLIGI",
+      "dil": "tr",
+      "durum": "aktif"
+    }
+  ]
+}

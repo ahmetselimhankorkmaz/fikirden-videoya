@@ -1,0 +1,36 @@
+{
+  "claude": {
+    "cliPath": null,
+    "model": "opus",
+    "effort": "high",
+    "maxSearches": 8,
+    "timeoutMin": 20,
+    "weeklyMaxSearches": 20
+  },
+  "elevenlabs": {
+    "voiceName": "",
+    "voiceId": "",
+    "modelId": "eleven_v4",
+    "voiceSettings": {
+      "stability": 0.35,
+      "similarity_boost": 0.8,
+      "style": 0.45,
+      "use_speaker_boost": true
+    },
+    "outputFormat": "mp3_44100_128"
+  },
+  "video": {
+    "minSec": 35,
+    "maxSec": 42,
+    "composition": "AutoReel",
+    "coverComposition": "AutoReelCover",
+    "handle": "@hesabin"
+  },
+  "paths": {
+    "production": "uretim",
+    "archive": "arsiv",
+    "topics": "automation/islenen-konular.json",
+    "logs": "automation/logs",
+    "weekly": "automation/haftalik"
+  }
+}
