@@ -1,0 +1,12 @@
+node_modules/
+.env
+.env.*
+!.env.example
+out/
+uretim/
+arsiv/
+public/
+automation/logs/
+automation/haftalik/
+automation/islenen-konular.json
+automation/takip-listesi.json
